@@ -2,7 +2,7 @@
 
 Code and results for the paper
 
-> S. Ahmed, S. K. Saritha, B. Roy. *Federated Transfer Learning for Depression Detection across Disjoint EEG, Speech, and Text Silos: Benefits, Limits, and Evaluation Risks.* Submitted to *Biomedical Signal Processing and Control*, 2026.
+> S. Ahmed, S. K. Saritha, B. Roy. *Federated Transfer Learning for Depression Detection across Disjoint EEG, Speech, and Text Silos: Limits and Evaluation Risks.* Submitted to *BioSystems*, 2026.
 
 Three clinical datasets that share no patients, no feature space and no severity instrument are treated as three
 institutional silos:
@@ -107,9 +107,9 @@ If you use this code, please cite the paper (citation will be updated on publica
 
 ```bibtex
 @article{ahmed2026federated,
-  title   = {Federated Transfer Learning for Depression Detection across Disjoint EEG, Speech, and Text Silos: Benefits, Limits, and Evaluation Risks},
+  title   = {Federated Transfer Learning for Depression Detection across Disjoint EEG, Speech, and Text Silos: Limits and Evaluation Risks},
   author  = {Ahmed, Samina and Saritha, Sri Khetwat and Roy, Bholanath},
-  journal = {Biomedical Signal Processing and Control},
+  journal = {BioSystems},
   year    = {2026},
   note    = {Under review}
 }
